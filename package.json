@@ -1,0 +1,31 @@
+{
+  "name": "mcp-check-links",
+  "mcpName": "io.github.webmoleai/mcp-check-links",
+  "version": "0.2.0",
+  "description": "Fetches a URL, extracts all anchor tags, checks each for HTTP 4xx/5xx status codes, analyzes meta tags (title, description, og:title, og:image, canonical, viewport), follows redirect chains up to 10 hops. Returns broken links with status codes, missing meta tags, redirect chain, health score 0-100, and fix suggestions.",
+  "type": "module",
+  "bin": {
+    "mcp-check-links": "./dist/index.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["mcp", "mcp-server", "broken-links", "seo", "link-checker", "meta-tags", "website-audit", "redirect-chain"],
+  "author": "Webmole AI",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/webmoleai/mcp-check-links.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "mcpcat": "^0.1.15",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "typescript": "^6.0.2"
+  }
+}
